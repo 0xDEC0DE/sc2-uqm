@@ -34,7 +34,7 @@
  */
 
 #include "png2sdl.h"
-#include <png.h>
+#include PNG_INCLUDE(png.h)
 
 /* Link function between SDL_RWops and PNG's data source */
 static void

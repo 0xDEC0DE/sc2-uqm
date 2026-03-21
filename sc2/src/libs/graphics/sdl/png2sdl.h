@@ -17,8 +17,15 @@
 #ifndef PNG2SDL_H_
 #define PNG2SDL_H_
 
-#include <SDL.h>
+#include "port.h"
+#include SDL_INCLUDE(SDL.h)
 
 SDL_Surface *TFB_png_to_sdl (SDL_RWops *src);
+
+#ifdef PNG_DIR
+#define PNG_INCLUDE(file) <PNG_DIR/file>
+#else
+#define PNG_INCLUDE(file) #file
+#endif
 
 #endif
